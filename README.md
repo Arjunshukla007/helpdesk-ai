@@ -10,6 +10,7 @@ A Python-based IT support knowledge assistant that searches runbooks and support
 ## Project highlights
 
 - Document ingestion and text chunking for PDF, Markdown and TXT files.
+- Five built-in troubleshooting runbooks covering Docker, Git, Linux, SQL and VPN, indexed at startup.
 - Hybrid retrieval using dense vector search and BM25, combined with Reciprocal Rank Fusion.
 - Source references so users can inspect the supporting document chunks.
 - Optional OpenAI-powered answer generation; local extractive answers remain available without an API key.
